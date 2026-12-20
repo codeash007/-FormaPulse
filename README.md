@@ -32,11 +32,13 @@ The public repository contains the compiled, publicly served Vite export of the 
 
 ## 🎬 Project Demo
 
-The live application is available here:
+The original FormaPulse demo video is hosted on Google Drive. Click the real video thumbnail below to open and play the MP4:
 
-[![Open the live FormaPulse demo](docs/assets/formapulse-start-screen.webp)](https://3-d-animated-ml.vercel.app/)
+[![Play the FormaPulse project demo](docs/assets/formapulse-demo-thumbnail.webp)](https://drive.google.com/file/d/1D4MQwA08sX9GbsjXFFqNdcaPN-mbT2Bt/view?usp=drivesdk)
 
-> **Demo video:** The actual MP4 demo video has not been added to this repository yet. The image above is a real screenshot of the deployed application and links to the live demo; it is not a replacement for the project video. Once the MP4 is provided, add it under `docs/assets/` and replace the image link with the video thumbnail link.
+This thumbnail was extracted from the user-provided original MP4 demo. The video is approximately 107 seconds long in 4K/60fps format. It remains hosted at the supplied Google Drive URL because the original file is approximately 663 MB, exceeding GitHub's standard 100 MB repository file limit.
+
+The live application is also available at the [FormaPulse Vercel deployment](https://3-d-animated-ml.vercel.app/).
 
 FormaPulse requests camera and microphone permission only after the user selects **Enable camera & mic**. Without permission, visitors can still browse the object picker and inspect the interface.
 
@@ -142,6 +144,7 @@ The start screen explains the camera and microphone interactions and lets users 
 ├── README.md
 ├── docs/
 │   └── assets/
+│       ├── formapulse-demo-thumbnail.webp
 │       └── formapulse-start-screen.webp
 └── formapulse-public-files.zip
 ```
