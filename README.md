@@ -15,7 +15,7 @@
 
 FormaPulse combines a dark glass-style interface with a particle-based 3D scene. It includes selectable collections of objects from anatomy, biology, engines, vehicles, machines and landmarks. Each object includes a short factual description and inspectable parts that can be highlighted with a pointing gesture.
 
-The public repository contains the compiled, publicly served Vite export of the application inside [`formapulse-public-files.zip`](formapulse-public-files.zip). The original editable source repository is not included in the export.
+This repository is a presentation and documentation page for FormaPulse. The application code and compiled deployment bundle are intentionally not stored here.
 
 ## Key Features
 
@@ -91,41 +91,9 @@ The deployed interface exposes the following collections:
 
 The object picker and compiled bundle are the source of truth for the currently available items.
 
-## Running the Public Build Locally
+## Accessing the Application
 
-Because the application uses ES modules, workers, WASM files and model assets, serve it over HTTP rather than opening `index.html` directly with `file://`.
-
-### 1. Clone the repository
-
-```bash
-git clone https://github.com/codeash007/-FormaPulse.git
-cd -FormaPulse
-```
-
-### 2. Extract the public build
-
-```bash
-unzip formapulse-public-files.zip
-cd formapulse-public
-```
-
-### 3. Start a local static server
-
-With Python:
-
-```bash
-python3 -m http.server 8080
-```
-
-Or with Node.js:
-
-```bash
-npx serve .
-```
-
-Open `http://localhost:8080` in a modern browser such as Chrome or Edge. Allow camera and microphone access when prompted to use gesture controls.
-
-> This repository contains a compiled production export, so there is no `package.json` or development build command in the current archive. Do not remove or rename the bundled `mediapipe/`, `models/`, `hand-worker.js` or `assets/` paths.
+The public application can be opened through the [FormaPulse Vercel deployment](https://3-d-animated-ml.vercel.app/). A modern browser with WebGL, camera access and microphone access is required for the full gesture-controlled experience. The repository intentionally does not include application source or compiled runtime files.
 
 ## Project Screenshots
 
@@ -146,28 +114,6 @@ The start screen explains the camera and microphone interactions and lets users 
 │   └── assets/
 │       ├── formapulse-demo-thumbnail.webp
 │       └── formapulse-start-screen.webp
-└── formapulse-public-files.zip
-```
-
-### Contents of `formapulse-public-files.zip`
-
-```text
-formapulse-public/
-├── index.html                         # Application shell and UI controls
-├── hand-worker.js                     # Worker that runs hand tracking off the UI thread
-├── README.txt                         # Public-export provenance note
-├── assets/
-│   ├── index-CNP8x7Ks.js              # Compiled application bundle
-│   └── index-CIFvMWqR.css             # Compiled application styles
-├── mediapipe/
-│   ├── vision_bundle.js               # MediaPipe Vision runtime
-│   └── wasm/
-│       ├── vision_wasm_internal.js
-│       ├── vision_wasm_internal.wasm
-│       ├── vision_wasm_nosimd_internal.js
-│       └── vision_wasm_nosimd_internal.wasm
-└── models/
-    └── hand_landmarker.task             # Hand Landmarker model
 ```
 
 ## Privacy and Browser Requirements
@@ -183,4 +129,4 @@ FormaPulse needs a modern browser with WebGL, camera access and microphone acces
 
 ## License and Export Notes
 
-No license file or editable source code was present in the inspected repository export. Add a license before accepting external contributions or redistributing the bundle.
+The application source and compiled deployment files are intentionally kept private outside this showcase repository. This page contains documentation, screenshots and links to the live demo only.
