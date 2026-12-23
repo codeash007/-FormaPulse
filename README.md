@@ -130,3 +130,7 @@ FormaPulse needs a modern browser with WebGL, camera access and microphone acces
 ## License and Export Notes
 
 The application source and compiled deployment files are intentionally kept private outside this showcase repository. This page contains documentation, screenshots and links to the live demo only.
+
+## Repository scope
+
+See [REPOSITORY_SCOPE.md](REPOSITORY_SCOPE.md) for the distinction between the external demo description and files available in this repository.
